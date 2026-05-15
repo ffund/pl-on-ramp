@@ -54,4 +54,4 @@ Note that instructor can control which sessions their students are permitted to 
 
 In Spring 2026, the pilot expanded to include two additional instructors and two additional courses, including two undergraduate courses. Shivendra Panwar used the model in ECE-UY 3613 Communication Networks, and John Zhao used it in ECE-GY 6353 Internet Architecture and Protocols; both courses used multiple-choice and numeric-response exam formats. Fraida Fund continued using the model in ECE-GY 6143 Introduction to Machine Learning with multiple-choice, numeric-response, and coding questions, and John Carter used it in CS-UY 2163 Introduction to Programming in C with numeric-response and coding questions. 
 
-Cumulatively, **XXX** exams were administered in the space in the Spring 2026 semester, across 17 sessions.
+Cumulatively, **236** exams were administered in the space in the Spring 2026 semester, across 17 sessions.
